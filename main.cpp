@@ -57,7 +57,7 @@ do
         break;
     }
 
-} while (opcion !=7 && 1<opcion<7);
+} while (opcion !=7 && (opcion >=1 && opcion<=6));
 
     return 0;
 }
