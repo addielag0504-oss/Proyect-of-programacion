@@ -1,0 +1,7 @@
+# Compilados y eecutables
+*.exe
+*.o
+*.obj
+
+# Carpetas de configuracion local
+.vscode
