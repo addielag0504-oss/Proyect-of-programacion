@@ -1,4 +1,6 @@
 #include "menu.h"
+#include "productos.h"
+#include "validacion.h"
 #include <iostream>
 using namespace std;
 void mostrar_menu(){
