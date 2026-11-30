@@ -1,6 +1,10 @@
 #include "menu.h"
 #include "productos.h"
 #include "validacion.h"
+#include "inventario.h"
+#include "finanzas.h"
+#include "compras.h"
+#include "ventas.h"
 #include <iostream>
 using namespace std;
 void mostrar_menu(){
